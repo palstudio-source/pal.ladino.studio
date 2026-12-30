@@ -1570,3 +1570,12 @@ video[src*="binni-3d"] { object-fit: contain !important; background: #fff; }
 .page-home .home-nav .pill { background: var(--pill-solid); -webkit-backdrop-filter: none; backdrop-filter: none; color: var(--ink); }
 .page-home .home-nav .pill:hover { background: var(--ink); color: #fff; }
 @media (max-width: 767.98px) { .home-nav .pills { justify-content: flex-end; } }
+
+/* ---- Accessibilità: contrasto del testo grigio almeno 4,5:1 ---- */
+:root { --grey: #6e6e6e; }
+.footer-bottom .copy { color: #9a9a9a; }
+/* ---- Home: la griglia Bootstrap dentro le scene occupa tutta la larghezza ---- */
+.scene > .row { align-self: stretch; }
+.scene > .row > [class*="col"] { display: flex; flex-direction: column; align-items: center; }
+.home-profile > .row > .col-12 { padding-left: 0; padding-right: 0; }
+.trail-hint { color: var(--grey); }
