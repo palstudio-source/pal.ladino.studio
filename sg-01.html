@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SG-01 — pal.ladino.studio</title>
+  <meta name="description" content="SG-01 is a pair of glasses in crystal acetate, designed to let light through. Soft rubber nose pads and temple tips keep them in place, while metal screws and hinges let them open and close thousands of times.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" id="favicon" type="image/png" sizes="32x32" href="assets/favicon/logo-gruppo-nero-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon/logo-gruppo-nero-180.png">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("page-enter")</script>
+  <!-- il modello 3D e il codice del workshop in file normali (non moduli):
+       cosi la pagina funziona anche aprendo l'HTML con un doppio clic -->
+  <script defer src="assets/models/sg-01.js"></script>
+  <script defer src="js/sg01/sg01.bundle.js"></script>
+</head>
+<body class="page-project">
+  <header class="topbar wrap">
+    <div class="topbar-row">
+      <div class="topbar-left">
+        <a class="brand repel" href="index.html" aria-label="pal.ladino.studio"><span class="ch" aria-hidden="true">p</span><span class="ch" aria-hidden="true">a</span><span class="ch" aria-hidden="true">l</span><span class="ch" aria-hidden="true">.</span><span class="ch" aria-hidden="true">l</span><span class="ch" aria-hidden="true">a</span><span class="ch" aria-hidden="true">d</span><span class="ch" aria-hidden="true">i</span><span class="ch" aria-hidden="true">n</span><span class="ch" aria-hidden="true">o</span><span class="ch" aria-hidden="true">.</span><span class="ch" aria-hidden="true">s</span><span class="ch" aria-hidden="true">t</span><span class="ch" aria-hidden="true">u</span><span class="ch" aria-hidden="true">d</span><span class="ch" aria-hidden="true">i</span><span class="ch" aria-hidden="true">o</span></a>
+        
+      </div>
+      <nav aria-label="Menu"><ul class="pills"><li><a class="pill" href="profile.html">Profile</a></li><li><a class="pill" href="projects.html" aria-current="page">Projects</a></li><li><a class="pill" href="passion.html">Passion</a></li><li><a class="pill" href="#contact">Contact</a></li></ul></nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="cover-full"><figure class="ph reveal cover" style="aspect-ratio:1440/860"><img src="assets/img/sg01-cover.webp" alt="SG-01 — cover" width="1440" height="860" loading="eager" fetchpriority="high" decoding="async"></figure></div>
+
+    <div class="wrap project-title">
+      <p class="t-small">2026</p>
+      <h1 class="t-display">SG-01</h1>
+    </div>
+
+    <div class="wrap project-info">
+      <div class="row">
+        <div class="col-12 col-md-4">
+          <ul class="disciplines t-small"><li>Product design</li><li>3D modelling</li><li>Web design</li><li class="project-link"><a href="https://palstudio-source.github.io/pal.SG-01/SG-01_Workshop/" target="_blank" rel="noopener">View the live project ↗</a></li></ul>
+        </div>
+        <div class="col-12 col-md-7 offset-md-1 col-xl-6 offset-xl-2 project-text t-body">
+        <p>SG-01 is a pair of glasses in crystal acetate, designed to let light through. Soft rubber nose pads and temple tips keep them in place, while metal screws and hinges let them open and close thousands of times.</p>
+        <p>Designed with Takwa Guezguez and Anna Porcellini for the 3D Visual course at UNIRSM Design. First the 3D model, built in Rhino from a real pair of glasses measured by hand; then a website to explore its views and movement, change its colours and try it on with the camera.</p>
+        <p class="sg-hidden" aria-hidden="true"><span id="mm-l"></span><span id="mm-a"></span><span id="mm-p"></span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap stack sg-rhino">
+      <div class="sg-part reveal">
+        <hr class="rule">
+        <div class="row">
+          <div class="col-12 col-md-4"><p class="t-small t-grey">01</p><h2 class="t-statement">3D modelling in Rhino</h2></div>
+          <div class="col-12 col-md-7 offset-md-1 col-xl-6 offset-xl-2 t-body"><p>Before the website, the object. SG-01 was rebuilt in Rhino from a real pair of glasses, measured by hand.</p></div>
+        </div>
+      </div>
+      <div class="sg-step row reveal">
+        <div class="col-12 col-md-4"><p class="t-small">Survey</p></div>
+        <div class="col-12 col-md-7 offset-md-1 col-xl-6 offset-xl-2 t-body"><p>Rulers, set squares and a calliper: a point at every change of curvature, otherwise one every 2 cm, plus the thickness of the material. Photos with rulers were tried too, but on such a small, curved object perspective changes the proportions: they stayed a visual reference, the measurements built the model.</p></div>
+      </div>
+      <div class="row"><div class="col-12 col-md-6"><figure class="ph reveal " style="aspect-ratio:668/500"><img src="assets/img/sg01-ref-front.webp" alt="SG-01 — reference photo, front" width="668" height="500" loading="lazy" decoding="async"></figure></div><div class="col-12 col-md-6"><figure class="ph reveal " style="aspect-ratio:668/500"><img src="assets/img/sg01-ref-side.webp" alt="SG-01 — reference photo, side" width="668" height="500" loading="lazy" decoding="async"></figure></div></div>
+      <p class="cap-under t-small">Reference photos, front and side.</p>
+      <figure class="ph reveal " style="aspect-ratio:1355/647"><img src="assets/img/sg01-sketch.webp" alt="SG-01 — survey sheets with measurements and thicknesses" width="1355" height="647" loading="lazy" decoding="async"></figure>
+      <p class="cap-under t-small">Survey sheets: measurements and thicknesses taken from the real glasses.</p>
+      <div class="sg-step row reveal">
+        <div class="col-12 col-md-4"><p class="t-small">Curves and surfaces</p></div>
+        <div class="col-12 col-md-7 offset-md-1 col-xl-6 offset-xl-2 t-body"><p>The points become curves (Curve, Trim, Join, BlendCrv) and the curves become surfaces with Sweep2. Only one half is modelled: the other is mirrored at the end, after correcting the bridge.</p></div>
+      </div>
+      <div class="row"><div class="col-12 col-md-6"><figure class="ph reveal " style="aspect-ratio:668/500"><img src="assets/img/sg01-rhino-side.webp" alt="SG-01 — side view in Rhino with the main dimensions" width="668" height="500" loading="lazy" decoding="async"></figure></div><div class="col-12 col-md-6"><figure class="ph reveal " style="aspect-ratio:668/500"><img src="assets/img/sg01-rhino-persp.webp" alt="SG-01 — the model in perspective in Rhino" width="668" height="500" loading="lazy" decoding="async"></figure></div></div>
+      <p class="cap-under t-small">Side view with the main dimensions, and the model in perspective.</p>
+      <div class="sg-step row reveal">
+        <div class="col-12 col-md-4"><p class="t-small">Components</p></div>
+        <div class="col-12 col-md-7 offset-md-1 col-xl-6 offset-xl-2 t-body"><p>Lens: its own Sweep2, moved 3 mm inside with OffsetSrf and 2 mm thick. Frame: inner surface with Patch around the nose. Temples: from 5 to 2 mm thick, rubber tips, hinge housing and pin. Then nose pads and nose gasket: five components, ready for the web.</p></div>
+      </div>
+      <div class="sg-part reveal">
+        <hr class="rule">
+        <div class="row">
+          <div class="col-12 col-md-4"><p class="t-small t-grey">02</p><h2 class="t-statement">Website development</h2></div>
+          <div class="col-12 col-md-7 offset-md-1 col-xl-6 offset-xl-2 t-body"><p>The Rhino model was exported to glTF and brought into the browser with three.js. Three simulations, all on this page: the story, the colours and the camera try-on.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="sg01 wrap stack">
+
+      <div class="phase-cap reveal"><p class="t-small t-grey">Simulation 1</p><p class="t-body">The story: scroll to see the views, the exploded view and the movement.</p></div>
+
+      <!-- ===== THE STORY: the 3D stage stays on screen while you scroll ===== -->
+      <section class="racconto" id="racconto" aria-label="The story of SG-01">
+        <span class="ancora" id="video" style="--s: 0"></span>
+        <span class="ancora" id="viste" style="--s: 0.11"></span>
+        <span class="ancora" id="esploso" style="--s: 0.55"></span>
+        <span class="ancora" id="movimento" style="--s: 0.75"></span>
+
+        <div class="palco" id="palco">
+          <div class="palco-3d" id="palco-3d"></div>
+          <div class="palco-velo" id="palco-velo" aria-hidden="true"></div>
+          <div class="etichette" id="etichette" aria-hidden="true"></div>
+          <p class="palco-stato" id="palco-stato">Loading</p>
+
+          <div class="didascalia didascalia-hero" data-da="0" data-a="0.035">
+            <p>SG-01</p>
+            <p class="tenue">Glasses · 3D Visual · Light, luminous</p>
+          </div>
+
+          <div class="video-comandi didascalia" data-da="0" data-a="0.035">
+            <button class="video-play" id="video-play" aria-label="Pause">Pause</button>
+            <div class="video-barra"><span id="video-avanzamento"></span></div>
+            <span class="video-tempo" id="video-tempo">00:00</span>
+            <span class="video-scena" id="video-scena">01 · Hinge</span>
+          </div>
+
+          <p class="scorri didascalia" data-da="0" data-a="0.02">Scroll</p>
+
+          <div class="didascalia didascalia-lato" data-da="0.075" data-a="0.19">
+            <p class="tenue">General views 01/04</p>
+            <h2>Front</h2>
+            <p id="misura-frontale">Width and height</p>
+          </div>
+          <div class="didascalia didascalia-lato" data-da="0.2" data-a="0.3">
+            <p class="tenue">General views 02/04</p>
+            <h2>Side</h2>
+            <p id="misura-laterale">Depth</p>
+          </div>
+          <div class="didascalia didascalia-lato" data-da="0.31" data-a="0.41">
+            <p class="tenue">General views 03/04</p>
+            <h2>Top</h2>
+            <p id="misura-alto">Plan</p>
+          </div>
+          <div class="didascalia didascalia-lato" data-da="0.42" data-a="0.5">
+            <p class="tenue">General views 04/04</p>
+            <h2>Perspective</h2>
+            <p>A slightly wrapping front, straight and thin temples, tips that curve down behind the ear.</p>
+          </div>
+          <div class="didascalia didascalia-lato" data-da="0.52" data-a="0.7">
+            <p class="tenue">Exploded view</p>
+            <h2>Five components</h2>
+            <p>Frame, lenses, temples, rubber nose pads and temple tips, metal screws and hinges: every piece in its place, and each one can be coloured.</p>
+          </div>
+          <div class="didascalia didascalia-lato" data-da="0.72" data-a="0.86">
+            <p class="tenue">Movement</p>
+            <h2>It folds</h2>
+            <p>The temples turn almost 90° around the hinges and fold behind the front.</p>
+          </div>
+          <div class="didascalia didascalia-lato" data-da="0.87" data-a="1.01">
+            <p class="tenue">Movement</p>
+            <h2>It opens</h2>
+            <p>One full turn, and the glasses are ready to wear again.</p>
+          </div>
+
+          <nav class="capitoli" aria-label="Chapters of the story">
+            <a href="#video" data-da="0" data-a="0.06">Video</a>
+            <a href="#viste" data-da="0.06" data-a="0.505">Views</a>
+            <a href="#esploso" data-da="0.505" data-a="0.71">Exploded</a>
+            <a href="#movimento" data-da="0.71" data-a="1.01">Movement</a>
+          </nav>
+        </div>
+      </section>
+
+      <div class="phase-cap reveal"><p class="t-small t-grey">Simulation 2</p><p class="t-body">Colours: drag to turn the glasses, pinch or Ctrl/⌘ + scroll to zoom.</p></div>
+
+      <!-- ===== COLOURS: the configurator ===== -->
+      <section class="sg-sim" id="personalizza" aria-label="Colours">
+        <div id="visore-luce" class="visore">
+          <p class="visore-segnaposto">Loading</p>
+          <span class="etichetta-angolo" id="etichetta-visore">Perspective</span>
+        </div>
+        <details class="sg-disclosure">
+          <summary><span>Views, movement and colours</span><span class="sg-plus" aria-hidden="true"></span></summary>
+          <div class="sg-disclosure-body">
+        <div class="row sg-controls">
+          <div class="col-12 col-md-4">
+            <div class="riga-comandi">
+              <button class="comando" id="btn-aste">Fold the temples</button>
+              <button class="comando" id="btn-esploso">Exploded</button>
+              <button class="comando selected" id="btn-giro">Stop rotation</button>
+            </div>
+            <div class="opzione">
+              <h3 class="opzione-titolo">View <span class="opzione-valore" id="valore-vista">Perspective</span></h3>
+              <div class="viste" id="viste-luce">
+                <button class="vista selected" data-vista="prospettica">Perspective</button>
+                <button class="vista" data-vista="frontale">Front</button>
+                <button class="vista" data-vista="laterale">Side</button>
+                <button class="vista" data-vista="alto">Top</button>
+                <button class="vista" data-vista="cerniera">Hinge</button>
+              </div>
+              <button class="comando comando-tour" id="btn-tour"><span class="icona-tour">▶</span> <span class="testo-tour">Start the tour of the views</span></button>
+            </div>
+          </div>
+          <div class="col-12 col-md-7 offset-md-1 col-xl-6 offset-xl-2">
+            <div class="prodotto-pannello" id="pannello-luce">
+              <p class="descrizione">Five components, five colours. You see them here, in the story above and on your face, with the camera.</p>
+              <div class="opzione" data-parte="struttura">
+                <h3 class="opzione-titolo">Frame <span class="opzione-valore"></span></h3>
+                <div class="campioni"></div>
+              </div>
+              <div class="opzione" data-parte="lenti">
+                <h3 class="opzione-titolo">Lenses <span class="opzione-valore"></span></h3>
+                <div class="campioni"></div>
+              </div>
+              <div class="opzione" data-parte="aste">
+                <h3 class="opzione-titolo">Temples <span class="opzione-valore"></span></h3>
+                <div class="campioni"></div>
+              </div>
+              <div class="opzione" data-parte="gomma">
+                <h3 class="opzione-titolo">Nose pads and temple tips <span class="opzione-valore"></span></h3>
+                <div class="campioni"></div>
+              </div>
+              <div class="opzione" data-parte="ferramenta">
+                <h3 class="opzione-titolo">Screws and hinges <span class="opzione-valore"></span></h3>
+                <div class="campioni"></div>
+              </div>
+              <div class="opzione">
+                <h3 class="opzione-titolo">Combination <span class="opzione-valore" id="valore-accostamento">Original</span></h3>
+                <div class="accostamenti" id="accostamenti"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+          </div>
+        </details>
+      </section>
+
+      <div class="phase-cap reveal"><p class="t-small t-grey">Simulation 3</p><p class="t-body">Virtual try-on: life size, on your face, with the colours you chose.</p></div>
+
+      <!-- ===== VIRTUAL TRY-ON ===== -->
+      <section class="sg-sim" id="prova" aria-label="Virtual try-on">
+        <div class="prova-riquadro" id="prova-riquadro">
+          <video id="prova-video" class="prova-video" playsinline muted></video>
+          <div class="invito" id="prova-invito">
+            <p>See how they look on you, life size.</p>
+            <button class="pulsante" id="prova-avvia">Turn on the camera</button>
+          </div>
+          <p class="prova-conto" id="prova-conto"></p>
+          <div class="prova-flash" id="prova-flash"></div>
+          <div class="prova-comandi">
+            <button class="prova-scatta" id="prova-scatta" aria-label="Take a photo"><span></span></button>
+            <button class="prova-autoscatto" id="prova-autoscatto">Timer 3 s</button>
+          </div>
+          <p class="messaggio prova-stato" id="prova-stato"></p>
+        </div>
+        <details class="sg-disclosure">
+          <summary><span>Try them on with the camera</span><span class="sg-plus" aria-hidden="true"></span></summary>
+          <div class="sg-disclosure-body">
+        <div class="row sg-controls">
+          <div class="col-12 col-md-4">
+            <p>Try them on</p>
+            <div class="riga-comandi">
+              <button class="comando" id="prova-ferma" disabled>Turn off the camera</button>
+            </div>
+          </div>
+          <div class="col-12 col-md-7 offset-md-1 col-xl-6 offset-xl-2">
+            <div class="prodotto-pannello">
+              <p class="descrizione">Life size, on your face, while you move, with the colours you chose. Up to 4 people at once. Take a photo and save it.</p>
+              <div class="opzione">
+                <h3 class="opzione-titolo">Size <span class="opzione-valore" id="valore-dimensione">100%</span></h3>
+                <input class="cursore" type="range" id="prova-dimensione" min="80" max="120" step="1" value="100" aria-label="Size">
+              </div>
+              <div class="opzione">
+                <h3 class="opzione-titolo">Height on the nose <span class="opzione-valore" id="valore-altezza">0 mm</span></h3>
+                <input class="cursore" type="range" id="prova-altezza" min="-15" max="15" step="1" value="0" aria-label="Height on the nose">
+              </div>
+              <div class="prova-galleria" id="prova-galleria">
+                <h3 class="opzione-titolo">Your photos</h3>
+                <div class="prova-foto" id="prova-foto"></div>
+              </div>
+              <p class="nota">Light in front of your face, whole head in the frame, about 50 cm from the screen. Space bar to take a photo. The video is analysed only in your browser: it is never sent or saved.</p>
+            </div>
+          </div>
+        </div>
+          </div>
+        </details>
+      </section>
+
+    </div>
+
+    
+
+    <div class="wrap next">
+      <hr class="rule">
+      <p class="t-small t-grey">Next project</p>
+      <a class="t-statement" href="chrysolithos.html">Chrysolíthos →</a>
+    </div>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer-big">
+        <a href="mailto:pal.ladino.studiorn@gmail.com">Email me.<span class="arrow" aria-hidden="true">↗</span></a><br>
+        <a href="tel:+393913987879">Phone me.<span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer-bottom t-small">
+        <a href="https://www.instagram.com/pal.ladino.studio/" target="_blank" rel="noopener">Instagram</a>
+        <span class="copy" data-year>© 2026</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
